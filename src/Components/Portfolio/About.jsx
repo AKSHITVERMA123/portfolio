@@ -1,7 +1,7 @@
 import "../style.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/css/bootstrap.min.css";
-import resume from "../Portfolio/Resume/Akshit Verma.pdf";
+import resume from "../Portfolio/Resume/Akshit Resume.pdf";
 
 const About = () => {
 

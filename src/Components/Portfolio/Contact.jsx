@@ -194,7 +194,7 @@ const Contact = () => {
                     </div>
                     <div className="address">
                         <div className="add1">Address: </div>
-                        <div className="add3">Bareilly, Uttar Pradesh,India</div>
+                        <div className="add3">Shahjahanpur, Uttar Pradesh,India</div>
                     </div>
                 </div>
                 <div className="d-flex justify-content-between">
